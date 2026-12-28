@@ -1,3 +1,4 @@
+setuptools<82
 oc-delivery-apps >= 11.2.9
 oc-orm-initializator >= 1.1.0
 flask
